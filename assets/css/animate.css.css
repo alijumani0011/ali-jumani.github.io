@@ -1,0 +1,52 @@
+/* Custom animation classes */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease-out;
+}
+
+.animate-on-scroll.animated {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.delay-1 {
+    transition-delay: 0.2s;
+}
+
+.delay-2 {
+    transition-delay: 0.4s;
+}
+
+.delay-3 {
+    transition-delay: 0.6s;
+}
+
+/* Slide in animations */
+.slide-in-left {
+    transform: translateX(-50px);
+    opacity: 0;
+    transition: all 0.5s ease-out;
+}
+
+.slide-in-right {
+    transform: translateX(50px);
+    opacity: 0;
+    transition: all 0.5s ease-out;
+}
+
+.slide-in-left.animated, 
+.slide-in-right.animated {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+/* Fade in animation */
+.fade-in {
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
